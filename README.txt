@@ -1,22 +1,30 @@
 ####### Patch français pour AIR #######
 ####### Rotome Traductions ####### 
-####### V1.0 - Build 18/07/2026 #######
+####### V1.1 - Build 23/12/2026 #######
 
-##### Changelog #####
+##### Changelog v1.1 #####
 
-- Corrections de fautes de frappe
-- Reformulations diverses
-- "Harmonisation" de certaines phrases répétées pour qu'elles ne soient pas traduites différemment à chaque fois
-- Travail sur la ponctuation pour la rendre à la fois plus proche du texte original et plus naturelle en français
-- Corrections de mauvais noms de personnage dans les infos de debug du script
+Corrections :
+- Certains espaces insécables étaient mal gérés
+- Une dizaine d'espaces autour de signes de ponctuation étaient absents ou en trop
+- 7 NdT contenaient encore des bakemoji
+- Une paire de fautes de frappe ont été éliminées
+- Gameexe.ini affichait encore 'Patch FR 0.2'
+- Les lignes <1119> et <1118> de SEEN0250 étaient inversées dans le script (le "problème" disparaissait à la compilation de toute façon)
+- La ligne <0787> de SEEN0295 contenait une guillemet en trop
+
+Texte :
+- 2 nouvelles NdT
+- Quelques reformulations mineures
+
+Autres :
+- Je mets à la disposition de quiconque est intéressé les fichiers de développement de ce patch, ainsi qu'un tutoriel portant sur leur utilisation, à l'adresse https://github.com/Pokroro/AIR_French
 
 ##### Présentation #####
 
 Ce patch propose une traduction complète et à la main de AIR de VisualArt's/Key (2000) en français. Plus précisément, ce patch est destiné à 'AIR Standard Edition' (PC, 2005, 18+).
 
 L'intégralité des textes du jeu, de même que l'intégralité des images contenant du texte en japonais, sont traduits.
-
-Les notes du traducteur s'affichent en cliquant sur le texte apparaissant dans une couleur différente du reste (ne fonctionne pas dans le log ; seul le texte "actuel" est cliquable).
 
 ##### Installation #####
 
@@ -25,26 +33,29 @@ Il suffit de glisser-déposer l'ensemble des fichiers présents dans l'archive �
 /!\ /!\ /!\
 Si vous souhaitez pouvoir remettre votre jeu en japonais, faites une copie des fichiers concernés avant de les écraser.
 
+Je conseille les polices de caractères Segoe UI pour un look compact, ou bien Courier pour un look rétro.
+
 ##### Notes #####
 
+- Les notes du traducteur s'affichent en cliquant sur le texte apparaissant dans une couleur différente du reste (ne fonctionne pas dans le log ; seul le texte "actuel" est cliquable).
 - Si vous voyez de l'anglais dans le jeu, c'est que le texte était déjà en anglais dans le jeu original !
 - Le menu "NAME" permettant de changer son nom est cassé. Vous êtes donc contraint de jouer en tant que 'Kunisaki Yukito'
 - Une poignée de chaînes de caractères apparaissant dans les menus contextuels sont encore en japonais. En effet, ceux-ci sont a priori impossible à remplacer à moins d'aller bidouiller jusqu'au moteur du jeu. Il est possible que ces quelques caractères japonais restants vous apparaissent sous la forme de mojibake ("SAY`è" à la place de "環境設定" ("préférences"), par exemple). Vous remarquerez de même que dans ces menus, ainsi que dans les notes du traducteur, le texte n'est pas accentué pour des raisons similaires.
 
-Ces derniers points ne devraient poser aucun problème de gameplay, mais il est possible de les éviter en lançant le jeu avec un outil comme AppLocale/Locale Emulator ou en changeant les paramètres régionaux de votre ordinateur, voire simplement en changeant la police de caractères in-game. Cela permet aussi de corriger des petits problèmes d'espaces entre les caractères, en particulier les points de suspension.
+Ce dernier point ne devrait poser aucun problème de gameplay, mais il est possible de le mitiger en lançant le jeu avec un outil comme AppLocale/Locale Emulator ou en changeant les paramètres régionaux de votre ordinateur, voire simplement en changeant la police de caractères en jeu. Cela permet aussi de corriger des petits problèmes d'espaces entre les caractères, en particulier les points de suspension.
 
 /!\ /!\ /!\
-- Notez qu'il arrive qu'une sauvegarde effectuée avec un jeu lancé avec des paramètres régionaux japonais soit illisible par le même jeu lancé avec des paramètres régionaux différents, et inversement. Par précaution, essayez de toujours lancer le jeu avec les mêmes paramètres régionaux.
+- Notez qu'il arrive qu'une sauvegarde effectuée avec un jeu lancé avec des paramètres régionaux japonais soit illisible par le même jeu lancé avec des paramètres régionaux différents, et inversement. Par précaution, essayez de toujours lancer le jeu avec les mêmes paramètres régionaux. Ce problème ne peut pas entraîner la perte de données de sauvegardes, il ne fait que perturber leur lecture.
 - Comme tous (?) les patchs, celui-ci introduit le fameux bug qui fait que le jeu plante si vous chargez une sauvegarde faite sur un choix depuis l'écran titre directement après avoir lancé le jeu. Pour le contourner, le plus simple est de lancer une nouvelle partie puis d'immédiatement charger votre sauvegarde depuis le menu accessible par un clic droit.
 
 ##### Contenu du patch #####
 
-1.2.9.5.map : Permet de bon fonctionnement de rlBabel.dll
-Gameexe.ini : Fournit la traduction des chaînes de caractères présentes dans les menus contextuels
-rlBabel.dll : Permet au jeu de supporter certains caractères non ASCII (é, è, ç...)
+1.2.9.5.map : Complément à RLDev qui permet le bon fonctionnement de rlBabel.dll
+Gameexe.ini : Liste de variables qui contient entre autres la traduction des chaînes de caractères présentes dans les menus contextuels
+rlBabel.dll : Complément à RLDev qui permet au jeu de supporter certains caractères non ASCII (é, è, ç...)
 README.txt : Ce que vous êtes en train de lire
-Seen.TXT : Détermine quels textes, choix, animations, images... apparaissent à l'écran, et quand ils apparaissent ; autrement dit, le script du jeu
-g00/ : Les images contenant du texte traduites en français
+Seen.TXT : Le script du jeu : détermine quels textes, choix, animations, images... apparaissent à l'écran, et quand ils apparaissent
+g00/ : Les images contenant du texte, avec ce dernier traduit en français
 
 ##### Remerciements #####
 
@@ -65,14 +76,10 @@ Elle attend dans l'air"
 
 - Il est généralement conseillé de suivre les routes dans l'ordre Misuzu -> Kano -> Minagi, bien que ce ne soit pas indispensable
 
-##### Futur du patch #####
-
-Je sortirai peut-être une version censurée ("all-ages") un jour™.
-
 ##### Contacts #####
 
 Discord : pokroro_
 Courriel : pokroro@gmail.com
 
 N'hésitez pas à me contacter si vous avez des suggestions, des critiques, des questions techniques, si vous avez trouvé des erreurs, ou simplement pour discuter :-)
-Vos retours sont les bienvenus.
+Tous les retours sont les bienvenus.
