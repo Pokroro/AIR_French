@@ -31,8 +31,8 @@ Ce patch propose une traduction complète et à la main de AIR de VisualArt's/Ke
 L'intégralité des textes du jeu, de même que l'intégralité des images contenant du texte en japonais, sont traduits.
 
 <p float="left">
-  <img src="https://github.com/user-attachments/assets/c54c2c7e-dfff-471a-a1d1-63ab2f280192" width="420" />
-  <img src="https://github.com/user-attachments/assets/88710cce-65c5-424b-85d6-eb1eb5492d45" width="420" />
+  <img src="https://github.com/user-attachments/assets/c54c2c7e-dfff-471a-a1d1-63ab2f280192" width="360" />
+  <img src="https://github.com/user-attachments/assets/88710cce-65c5-424b-85d6-eb1eb5492d45" width="360" />
 </p>
 
 ##### Installation #####
