@@ -1,6 +1,10 @@
 ####### Patch français pour AIR #######
+
 ####### Rotome Traductions ####### 
+
 ####### V1.1 - Build 23/12/2026 #######
+
+LES FICHIERS CI-DESSUS SONT DES FICHIERS DE DÉVELOPPEMENT POUR LES CURIEUX. LE PATCH SE TÉLÉCHARGE [ICI](https://github.com/Pokroro/AIR_French/releases/download/v1.1/Rotome.AIR_FR_v1.1.zip).
 
 ##### Changelog v1.1 #####
 
@@ -26,11 +30,16 @@ Ce patch propose une traduction complète et à la main de AIR de VisualArt's/Ke
 
 L'intégralité des textes du jeu, de même que l'intégralité des images contenant du texte en japonais, sont traduits.
 
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/c54c2c7e-dfff-471a-a1d1-63ab2f280192" width="420" />
+  <img src="https://github.com/user-attachments/assets/88710cce-65c5-424b-85d6-eb1eb5492d45" width="420" />
+</p>
+
 ##### Installation #####
 
 Il suffit de glisser-déposer l'ensemble des fichiers présents dans l'archive à la racine du dossier d'installation du jeu (là où se trouvent Gameexe.ini, RealLive.exe et Seen.txt), et d'accepter quand on vous demande d'écraser certains fichiers.
 
-/!\ /!\ /!\
+/!\ /!\ /!\\
 Si vous souhaitez pouvoir remettre votre jeu en japonais, faites une copie des fichiers concernés avant de les écraser.
 
 Je conseille les polices de caractères Segoe UI pour un look compact, ou bien Courier pour un look rétro.
@@ -50,12 +59,12 @@ Ce dernier point ne devrait poser aucun problème de gameplay, mais il est possi
 
 ##### Contenu du patch #####
 
-1.2.9.5.map : Complément à RLDev qui permet le bon fonctionnement de rlBabel.dll
-Gameexe.ini : Liste de variables qui contient entre autres la traduction des chaînes de caractères présentes dans les menus contextuels
-rlBabel.dll : Complément à RLDev qui permet au jeu de supporter certains caractères non ASCII (é, è, ç...)
-README.txt : Ce que vous êtes en train de lire
-Seen.TXT : Le script du jeu : détermine quels textes, choix, animations, images... apparaissent à l'écran, et quand ils apparaissent
-g00/ : Les images contenant du texte, avec ce dernier traduit en français
+- `1.2.9.5.map` : Complément à RLDev qui permet le bon fonctionnement de rlBabel.dll
+- `Gameexe.ini` : Liste de variables qui contient entre autres la traduction des chaînes de caractères présentes dans les menus contextuels
+- `rlBabel.dll` : Complément à RLDev qui permet au jeu de supporter certains caractères non ASCII (é, è, ç...)
+- `README.txt` : Ce que vous êtes en train de lire
+- `Seen.TXT` : Le script du jeu : détermine quels textes, choix, animations, images... apparaissent à l'écran, et quand ils apparaissent
+- `g00/` : Les images contenant du texte, avec ce dernier traduit en français
 
 ##### Remerciements #####
 
